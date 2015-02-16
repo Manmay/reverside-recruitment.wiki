@@ -1,17 +1,17 @@
-### Development Environment Setup :
+## Development Environment Setup :
 
-## Pre-requisite :
+### Pre-requisite :
 - Install JDK 1.6 above
 - Install Git
 - Install Maven
 - Install IDE (Eclipse/IntellijIDEA/Netbeans)
 
-## Setup :
+### Setup :
 - Download source code using `git clone https://github.com/Manmay/reverside-recruitment.git`
 - Build project  with `mvn clean install`
 - Import project as a maven project into your IDE
 
-## Standard Practice :
+### Standard Practice :
 - Pull the codebase regularly, at least twice daily
 - Commit after small meaningful change with proper comment
 - Pull and then build the code every time before you push 
