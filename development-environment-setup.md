@@ -6,7 +6,7 @@
 - Install Maven
 - Install IDE
 
-
-Download Project Source Code 
-Build Project On Your Machine
-Import Into Your IDE
+Steps :
+- Download Source Code 
+- Build Project On Your Machine
+- Import Project To Your IDE
