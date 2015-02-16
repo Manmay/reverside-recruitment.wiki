@@ -14,5 +14,7 @@
 ### Standard Practice :
 - Pull the codebase regularly, at least twice daily
 - Commit after small meaningful change with proper comment
-- Pull and then build the code every time before you push 
 - Push the code after a meaningful change to the codebase
+- Pull the code every time before you push
+- Build the code without skipping tests before push
+- Don't push if the build is broken, push only after fixing the build 
