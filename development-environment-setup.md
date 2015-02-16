@@ -1,10 +1,10 @@
-Development Environment Setup :
+### Development Environment Setup :
 
-Pre-requisite :
+### Pre-requisite :
 - Install JDK 1.6 above
-- Install git ()
-- Install Maven ()
-- Install IDE ()
+- Install Git
+- Install Maven
+- Install IDE
 
 
 Download Project Source Code 
