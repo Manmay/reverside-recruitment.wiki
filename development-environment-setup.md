@@ -6,13 +6,13 @@
 - Install Maven
 - Install IDE (Eclipse/IntellijIDEA/Netbeans)
 
-### Setup :
+## Setup :
 - Download source code `git clone https://github.com/Manmay/reverside-recruitment.git`
 - Build project `cd reverside-recruitment`  `mvn clean install`
-- Import project as maven project into your IDE
+- Import project as a maven project into your IDE
 
 ## Standard Practice :
-- Pull the project from scm before start with your development
-- Develop following TDD
-- Commit after small meaningful changes
-- Push the code (Pull the code before Push)
+- Pull the codebase regularly, at least twice daily
+- Commit after small meaningful change with proper comment
+- Pull and then build the code every time before you push 
+- Push the code after a meaningful change to the codebase
