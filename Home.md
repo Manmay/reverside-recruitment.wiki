@@ -1,4 +1,5 @@
-# Welcome to the reverside-recruitment wiki!
+# Welcome
+## Reverside Recruitment Application
 
 [Development Environment Setup](Development-Environment-Setup)
 
