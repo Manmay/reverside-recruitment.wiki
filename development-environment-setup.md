@@ -7,8 +7,8 @@
 - Install IDE (Eclipse/IntellijIDEA/Netbeans)
 
 ## Setup :
-- Download source code `git clone https://github.com/Manmay/reverside-recruitment.git`
-- Build project `cd reverside-recruitment`  `mvn clean install`
+- Download source code using `git clone https://github.com/Manmay/reverside-recruitment.git`
+- Build project  with `mvn clean install`
 - Import project as a maven project into your IDE
 
 ## Standard Practice :
