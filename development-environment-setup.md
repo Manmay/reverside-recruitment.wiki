@@ -6,7 +6,13 @@
 - Install Maven
 - Install IDE
 
-### Steps :
-- Download Source Code 
-- Build Project On Your Machine
+### Setup :
+- Download Source Code `git clone url`
+- Build Project On Your Machine `mvn clean install`
 - Import Project To Your IDE
+
+### Standard Practice :
+- Pull the project from scm before start with your development
+- Develop following TDD
+- Commit after small meaningful changes
+- Push the code (Pull the code before Push)
