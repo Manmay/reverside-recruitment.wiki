@@ -4,7 +4,7 @@
 - Install JDK 1.6 above
 - Install Git
 - Install Maven
-- Install IDE
+- Install IDE (Eclipse/IntellijIDEA/Netbeans)
 
 ### Setup :
 - Download Source Code `git clone https://github.com/Manmay/reverside-recruitment.git`
