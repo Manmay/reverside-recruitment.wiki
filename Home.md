@@ -2,5 +2,5 @@
 
 [Development Environment Setup](Development-Environment-Setup)
 
-[Agile Board](Agile-Board)
+[Access Online Story Board](Agile-Board)
 
