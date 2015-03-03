@@ -3,13 +3,19 @@
 ### Pre-requisite :
 - Install JDK 1.6 above
 - Install Git
-- Install Maven
-- Install IDE (Eclipse/IntellijIDEA/Netbeans)
+- Install Gradle
+- Install IDE (Eclipse/IntellijIDEA/Netbeans/Android Studio(for Android))
 
 ### Setup :
+ 1. **Command Line**
 - Download source code using `git clone https://github.com/Manmay/reverside-recruitment.git`
-- Build project  with `mvn clean install`
-- Import project as a maven project into your IDE
+- Build project  with `gradle build`
+- Import project as a gradle project into your IDE
+ 2. **Though IDE(Intellij IDEA or Android Studio)**
+* In the IDE Menu Go to **VCS>Checkout from Version Control>Github**
+* If your IDE is properly set for git and github, it will ask for **Vcs Repository URL**, **Parent Directory and Directory Name**. Put the above URL into Vcs Repository URL and click **clone**.
+* Build and run the project.
+
 
 ### Standard Practice :
 - Pull the codebase regularly, at least twice daily
