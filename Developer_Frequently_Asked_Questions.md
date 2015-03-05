@@ -1,7 +1,8 @@
 Developer Frequently Asked Questions
 
-1: How to start db ?
+How to start db ?
 
-2: How start rest api ?
+How start rest api ?
 
-3: How to add records to db tables ?
+Q: How to add records to db tables ?
+Keep the insert sqls in /recruitment-api/src/main/resources/data.sql. Spring boot will execute all the sql in data.sql file over the underlysing database during application startup.
