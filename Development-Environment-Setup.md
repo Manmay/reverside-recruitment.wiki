@@ -9,6 +9,7 @@
 ### Setup :
  1. **Command Line**
 - Download source code using `git clone https://github.com/Manmay/reverside-recruitment.git`
+- Change the directory to project directory.(`cd reverside-recruitment`)
 - Build project  with `gradle build`
 - Import project as a gradle project into your IDE
  2. **Though IDE(Intellij IDEA or Android Studio)**
