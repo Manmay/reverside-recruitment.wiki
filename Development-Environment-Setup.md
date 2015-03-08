@@ -3,7 +3,7 @@
 ### Pre-requisite :
 - Install JDK 1.6 above
 - Install Git
-- Install Gradle
+- Install Gradle 2.2
 - Install IDE (Eclipse/IntellijIDEA/Netbeans/Android Studio(for Android))
 
 ### Setup :
