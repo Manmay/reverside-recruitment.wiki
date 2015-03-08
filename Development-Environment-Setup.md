@@ -11,7 +11,7 @@
 - Download source code using `git clone https://github.com/Manmay/reverside-recruitment.git`
 - Change the directory to project directory.(`cd reverside-recruitment`)
 - Build project  with `gradle build`
-- Import project as a gradle project into your IDE
+- Import project as a gradle project into your IDE.(During import use use local gradle distribution with gradle 2.2 installed in system)
  2. **Though IDE(Intellij IDEA or Android Studio)**
 * In the IDE Menu Go to **VCS>Checkout from Version Control>Github**
 * If your IDE is properly set for git and github, it will ask for **Vcs Repository URL**, **Parent Directory and Directory Name**. Put the above URL into Vcs Repository URL and click **clone**.
