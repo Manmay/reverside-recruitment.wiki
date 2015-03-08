@@ -14,6 +14,7 @@
  2. **Though IDE(Intellij IDEA or Android Studio)**
 * In the IDE Menu Go to **VCS>Checkout from Version Control>Github**
 * If your IDE is properly set for git and github, it will ask for **Vcs Repository URL**, **Parent Directory and Directory Name**. Put the above URL into Vcs Repository URL and click **clone**.
+* in **Import Project from Gradle** choose either **Use customizable gradle wrapper** or **Use local gradle disribution** and press **Ok**.(For best result install Gradle 2.2)
 * Build and run the project.
 
 
