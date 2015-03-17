@@ -20,6 +20,6 @@ Prepare insert sqls and append them to /recruitment-api/src/main/resources/data.
 
 If the service url matches the pattern /api/** then the service is secured with HTTP basic auth.
 
-*Q: How to test REST services ?
+*Q: How to test REST services ?**
 
 Start rest service locally. And access the page with url http://localhost:8080/. Change the input box on top with value /api-docs and click explore. It will render the UI with list of all the services exposed and also provide the interface to test them.
